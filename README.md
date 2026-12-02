@@ -8,6 +8,8 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21636354.svg)](https://doi.org/10.5281/zenodo.21636354)
 
+> **No longer maintained (December 2026).** Use [paper-preflight](https://github.com/amos689/paper-preflight) instead. It does what ghostcite does (DOI author, year and retraction checks, no LLM) against six databases instead of one, and also catches duplicate entries, correction notices and shortened author lists. It reads `.bib`, Word, Markdown, LaTeX and PDF, and has a pre-commit hook, a GitHub Action and an MCP server. On one 25-reference bibliography with five planted errors, both tools caught all five; ghostcite raised two false alarms on correct entries and paper-preflight one. ghostcite stays installable from PyPI, but it will get no further fixes.
+
 **Catch ghost citations — right DOI, wrong author.**
 
 <p align="center"><img src="examples/assets/demo.gif" alt="ghostcite catching a ghost citation" width="800"></p>
@@ -209,7 +211,7 @@ Drop in the composite **GitHub Action**:
 ```yaml
 repos:
   - repo: https://github.com/musharna/ghostcite
-    rev: v0.6.4
+    rev: v0.6.5
     hooks:
       - id: ghostcite
         # Staged .bib/.md files are appended automatically; args carries flags only.

@@ -6,6 +6,15 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.6.5] - 2026-12-02
+
+### Deprecated
+
+- **ghostcite is no longer maintained.** Use
+  [paper-preflight](https://github.com/amos689/paper-preflight): it covers the
+  same checks against six databases and more. This is the last release; the
+  README says why.
+
 ### Fixed
 
 - **A Retraction Watch snapshot hid retractions CrossRef reported.** With a
